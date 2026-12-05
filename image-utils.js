@@ -1,0 +1,1 @@
+export const isImage=file=>!!file&&file.type.startsWith('image/');export const formatBytes=n=>`${(n/1024).toFixed(1)} KB`;

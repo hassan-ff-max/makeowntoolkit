@@ -1,0 +1,1 @@
+export const APP_NAME='HASSAN X TOOLKIT MAKER';export const MAX_SAVED_TOOLKITS=40;

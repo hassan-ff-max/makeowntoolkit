@@ -1,0 +1,1 @@
+export function createProject(id){return{id,name:'',url:'',description:'',cover:'',gallery:[]}}
