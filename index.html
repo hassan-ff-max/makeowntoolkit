@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b18">
+  <title>HASSAN X TOOLKIT MAKER</title>
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/styles-gallery.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/3d/scene.css">
+  <link rel="stylesheet" href="assets/css/3d/tilt.css">
+  <link rel="stylesheet" href="assets/css/3d/cards.css">
+  <link rel="stylesheet" href="assets/css/3d/buttons.css">
+  <link rel="stylesheet" href="assets/css/3d/intro.css">
+  <link rel="stylesheet" href="assets/css/3d/parallax.css">
+  <link rel="stylesheet" href="assets/css/forms.css">\n  <link rel="stylesheet" href="assets/css/utility.css">\n  <link rel="stylesheet" href="assets/css/3d/scene-grid.css">\n  <link rel="stylesheet" href="assets/css/3d/scene-glow.css">\n  <link rel="stylesheet" href="assets/css/3d/scene-motion.css">\n  <link rel="stylesheet" href="assets/css/3d/card-hover.css">\n  <link rel="stylesheet" href="assets/css/3d/button-depth.css">\n  <link rel="stylesheet" href="assets/css/3d/intro-effects.css">\n  <link rel="stylesheet" href="assets/css/3d/parallax-layers.css">\n</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">HX</span><span>HASSAN X <b>TOOLKIT MAKER</b></span></a>
+    <div class="top-actions"><span class="save-state" id="saveState">● All changes saved locally</span><button class="btn btn-ghost press3d" id="previewBtn">Preview</button><button class="btn btn-primary press3d" id="exportBtn">Export Toolkit ZIP</button></div>
+  </header>
+  <main class="shell">
+    <section class="hero intro3d">
+      <div class="hero-copy"><span class="eyebrow">YOUR CREATIVE WORKSPACE</span><h1>Build your own <em>toolkit universe.</em></h1><p>Create a polished project showcase with 3D motion, custom themes, project galleries and exportable source files.</p><div class="hero-pills"><span>✦ 40+ themes</span><span>◈ 3D interactions</span><span>↗ ZIP export</span></div></div>
+      <div class="hero-object" data-tilt><div class="orb orb-a"></div><div class="orb orb-b"></div><div class="glass-cube"><span>HX</span></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div></div>
+    </section>
+    <div class="workspace">
+      <aside class="sidebar">
+        <div class="side-heading">WORKSPACE</div>
+        <a class="side-link active" href="#builder">✦ Builder</a><a class="side-link" href="#stylePanel">◈ Style studio</a><a class="side-link" href="#projectsPanel">▦ Projects</a><a class="side-link" href="#savedPanel">◷ Saved toolkits</a>
+        <div class="side-note"><b>Quick tip</b><p>Your draft is saved in this browser automatically. Export a ZIP to keep a portable copy.</p></div>
+      </aside>
+      <section class="builder" id="builder">
+        <div class="section-head"><div><span class="eyebrow">STEP 01 — IDENTITY</span><h2>Toolkit details</h2></div><span class="step-count">01 <i>/ 04</i></span></div>
+        <div class="panel form-panel">
+          <label>Toolkit name<input id="toolkitName" placeholder="e.g. Hassan Creative Toolkit" maxlength="70"></label>
+          <label>Categories <span class="hint">Add the categories that should appear in your toolkit navigation</span><div class="inline-field"><input id="categoryInput" placeholder="e.g. Web Tools"><button class="btn btn-secondary press3d" id="addCategoryBtn">Add category</button></div></label>
+          <div class="chips" id="categoryChips"></div>
+          <label>Toolkit logo / cover image <span class="hint">Choose an image from your device gallery</span><input id="logoInput" type="file" accept="image/*"><div class="image-preview" id="logoPreview">No image selected</div></label>
+        </div>
+        <div class="section-head" id="projectsPanel"><div><span class="eyebrow">STEP 02 — CONTENT</span><h2>Your projects</h2><p class="muted">Add as many project cards as you need. Each card can have its own cover and gallery.</p></div><span class="step-count" id="projectCount">00 projects</span></div>
+        <div id="projectsList" class="project-list"></div>
+        <button class="add-project press3d" id="addProjectBtn"><span>＋</span><b>Create section / Add project</b><small>Add another project card</small></button>
+        <div class="section-head" id="stylePanel"><div><span class="eyebrow">STEP 03 — APPEARANCE</span><h2>Toolkit style studio</h2><p class="muted">Choose a visual direction. Every theme is selectable and changes the preview.</p></div><span class="step-count">40+ styles</span></div>
+        <div class="style-toolbar"><input id="styleSearch" placeholder="Search styles..."><select id="styleFilter"><option value="all">All styles</option><option>3D</option><option>Cartoon</option><option>Realistic</option><option>Minimal</option><option>Neon</option><option>Glass</option></select></div>
+        <div class="style-grid" id="styleGrid"></div>
+        <div class="section-head"><div><span class="eyebrow">STEP 04 — FINISH</span><h2>Motion & details</h2></div></div>
+        <div class="panel options-panel">
+          <label class="switch-row"><span><b>3D card tilt</b><small>Cards tilt toward the pointer on supported devices</small></span><input type="checkbox" id="tiltToggle" checked></label>
+          <label class="switch-row"><span><b>3D intro animation</b><small>Animate the toolkit hero when it opens</small></span><input type="checkbox" id="introToggle" checked></label>
+          <label class="switch-row"><span><b>Button press motion</b><small>Give buttons a tactile 3D press effect</small></span><input type="checkbox" id="buttonToggle" checked></label>
+          <label class="switch-row"><span><b>Animated background</b><small>Subtle floating ambient lighting</small></span><input type="checkbox" id="backgroundToggle" checked></label>
+        </div>
+        <div class="section-head" id="savedPanel"><div><span class="eyebrow">YOUR LIBRARY</span><h2>Old toolkit codes</h2><p class="muted">Saved drafts can be reopened and edited. Exported ZIPs are downloaded to your device.</p></div></div>
+        <div class="panel saved-panel" id="savedList"><div class="empty-state">No saved toolkits yet. Your first draft will appear here.</div></div>
+      </section>
+      <aside class="preview-column"><div class="preview-sticky"><div class="preview-top"><span>LIVE PREVIEW</span><span class="live-dot">● LIVE</span></div><div class="preview-device" id="livePreview"><div class="preview-cover"><div class="preview-logo" id="previewLogo">HX</div><span class="preview-category" id="previewCategory">MY TOOLKIT</span><h3 id="previewName">Your Toolkit</h3><p id="previewDescription">Your projects will appear here.</p></div><div class="preview-projects" id="previewProjects"><div class="preview-placeholder">Add a project to see it here</div></div></div><p class="preview-foot">Preview updates as you build</p></div></aside>
+    </div>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <dialog id="previewDialog" class="preview-dialog"><div class="dialog-head"><b>Toolkit preview</b><button class="icon-btn" id="closePreview">✕</button></div><div id="fullPreview"></div></dialog>
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>\n  <script type="module" src="assets/js/app.js"></script>
+</body></html>
