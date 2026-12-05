@@ -1,0 +1,1 @@
+export const sortNewestFirst=items=>[...items].sort((a,b)=>new Date(b._savedAt)-new Date(a._savedAt));

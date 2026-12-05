@@ -1,0 +1,2 @@
+import {renderPreview} from './render.js';
+export function openPreview(data){renderPreview(data);const d=document.querySelector('#previewDialog');const full=document.querySelector('#fullPreview');full.innerHTML=document.querySelector('#livePreview').outerHTML;d.showModal()}

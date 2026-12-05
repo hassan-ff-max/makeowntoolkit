@@ -1,0 +1,1 @@
+export function setValue(selector,value){const el=document.querySelector(selector);if(el)el.value=value??''}

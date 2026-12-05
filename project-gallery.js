@@ -1,0 +1,1 @@
+export function galleryCount(project){return(project.gallery||[]).length}
