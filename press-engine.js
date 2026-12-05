@@ -1,0 +1,1 @@
+export function initPress(enabled=true){document.body.classList.toggle('press-motion',enabled);document.querySelectorAll('.press3d').forEach(b=>b.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){b.classList.add('key-press');setTimeout(()=>b.classList.remove('key-press'),130)}}))}

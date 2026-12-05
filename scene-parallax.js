@@ -1,0 +1,1 @@
+export function sceneParallax(){const s=document.querySelector('.hero');if(!s)return;window.addEventListener('scroll',()=>{s.style.backgroundPositionY=`${window.scrollY*.08}px`},{passive:true})}

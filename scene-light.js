@@ -1,0 +1,1 @@
+export function setSceneLight(enabled){document.body.classList.toggle('lights-on',enabled)}

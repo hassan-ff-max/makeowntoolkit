@@ -1,0 +1,1 @@
+export function addPressFeedback(){document.addEventListener('pointerdown',e=>{const b=e.target.closest('button');if(b)b.classList.add('pressed')});document.addEventListener('pointerup',()=>document.querySelectorAll('.pressed').forEach(b=>b.classList.remove('pressed')))}

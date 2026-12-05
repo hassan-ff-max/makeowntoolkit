@@ -1,0 +1,1 @@
+export function hoverLift(){document.querySelectorAll('.btn,.small-btn').forEach(el=>el.addEventListener('pointerenter',()=>el.style.filter='brightness(1.1)'))}

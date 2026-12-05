@@ -1,0 +1,1 @@
+export function initCube(){const cube=document.querySelector('.glass-cube');if(cube)cube.setAttribute('aria-label','3D toolkit emblem')}

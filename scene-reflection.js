@@ -1,0 +1,1 @@
+export function sceneReflection(){document.querySelectorAll('.glass-cube').forEach(el=>el.style.webkitBoxReflect='below 8px linear-gradient(transparent,#ffffff12)')}

@@ -1,0 +1,1 @@
+export function toggleOrbs(enabled){document.querySelectorAll('.orb,.orbit').forEach(el=>el.hidden=!enabled)}

@@ -1,0 +1,1 @@
+export function replayIntro(){const el=document.querySelector('.hero');if(!el)return;el.classList.remove('intro3d');void el.offsetWidth;el.classList.add('intro3d')}

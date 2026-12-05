@@ -1,0 +1,1 @@
+export function depthShadow(){document.querySelectorAll('.project-card').forEach(el=>el.style.boxShadow='0 16px 30px #0003')}

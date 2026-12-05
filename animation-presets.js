@@ -1,0 +1,1 @@
+export const presets={soft:{duration:700,easing:'cubic-bezier(.2,.8,.2,1)'},snappy:{duration:180,easing:'ease-out'},float:{duration:4000,easing:'ease-in-out'}};

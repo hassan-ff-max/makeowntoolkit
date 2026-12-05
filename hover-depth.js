@@ -1,0 +1,1 @@
+export function initHoverDepth(){document.querySelectorAll('.style-card,.preview-project').forEach(el=>el.addEventListener('pointerenter',()=>el.style.filter='brightness(1.12)'))}

@@ -1,0 +1,1 @@
+export function initIntro(enabled=true){document.querySelector('.hero')?.classList.toggle('intro3d',enabled)}

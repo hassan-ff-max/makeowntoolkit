@@ -1,0 +1,1 @@
+export function setPerspective(){document.querySelectorAll('.project-card,.style-card').forEach(el=>el.style.perspective='900px')}

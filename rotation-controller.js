@@ -1,0 +1,1 @@
+export function resetRotations(){document.querySelectorAll('[data-tilt]').forEach(el=>el.style.transform='')}

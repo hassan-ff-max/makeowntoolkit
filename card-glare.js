@@ -1,0 +1,1 @@
+export function initGlare(){document.querySelectorAll('.project-card').forEach(el=>{el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.setProperty('--glare-x',`${e.clientX-r.left}px`);el.style.setProperty('--glare-y',`${e.clientY-r.top}px`)})})}

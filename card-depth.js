@@ -1,0 +1,1 @@
+export function applyCardDepth(){document.querySelectorAll('.project-card').forEach((c,i)=>{c.style.setProperty('--card-index',i);c.style.transformStyle='preserve-3d'})}
