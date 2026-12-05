@@ -1,0 +1,1 @@
+export function createManifest(data){return{title:data.name,category:data.categories,projectCount:data.projects.length,generatedAt:new Date().toISOString()}}
