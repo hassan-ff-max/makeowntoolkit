@@ -1,0 +1,1 @@
+.press3d,.small-btn,.icon-btn{transition:transform .12s,box-shadow .12s;box-shadow:0 4px 0 #0005}.press3d:active,.small-btn:active,.icon-btn:active{transform:translateY(4px) scale(.98);box-shadow:0 0 0 #0005}
